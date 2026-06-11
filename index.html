@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayman Firos — Web Creator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Ayman Firos — creating beautiful webpages with HTML, CSS and JavaScript" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Ayman<span>Firos</span></h1>
+      <button id="themeToggle" class="btn small">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="profile">
+        <div class="avatar">AF</div>
+        <div class="intro">
+          <h2>Hi, I'm <strong>Ayman Firos</strong></h2>
+          <p class="lead">I love creating modern, responsive webpages using HTML, CSS and JavaScript. I focus on clean code, lovely visuals, and delightful interactions.</p>
+          <div class="cta">
+            <a href="#projects" class="btn">See projects</a>
+            <a href="#contact" class="btn ghost">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h3>About</h3>
+      <p>I build front-end experiences — responsive layouts, animations, accessible components, and small apps. I enjoy learning new techniques and improving the user experience with thoughtful interactions.</p>
+      <ul class="info-list">
+        <li><strong>Location:</strong> Your city</li>
+        <li><strong>Focus:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Tooling:</strong> VS Code, Chrome DevTools</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="card">
+      <h3>Skills</h3>
+      <div class="skills-grid">
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">Responsive Design</span>
+        <span class="badge">Accessibility</span>
+        <span class="badge">Animations</span>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h3>Selected Projects</h3>
+      <div class="projects">
+        <article class="project">
+          <h4>Portfolio Template</h4>
+          <p>A minimal, responsive portfolio template built with HTML, modern CSS and small JS for interactions.</p>
+        </article>
+        <article class="project">
+          <h4>Interactive UI Kit</h4>
+          <p>Reusable components with animations and accessible patterns.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card contact-card">
+      <h3>Contact</h3>
+      <p>Want to collaborate or see more work? Send a message below.</p>
+      <form id="contactForm">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Message</button>
+        </div>
+        <p id="formStatus" class="muted" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Ayman Firos — built with ❤️ using HTML, CSS & JS</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

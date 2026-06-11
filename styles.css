@@ -1,0 +1,60 @@
+/* Simple attractive profile styles */
+:root{
+  --bg:#0f1724;
+  --card:#0f1728cc;
+  --muted:#9aa4b2;
+  --accent:#7c5cff;
+  --glass: rgba(255,255,255,0.04);
+  --text:#e6eef6;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#071229 0%,#081226 60%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+.container{max-width:1000px;margin:0 auto;padding:1.25rem}
+.site-header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+.logo{font-weight:700;letter-spacing:0.4px}
+.logo span{color:var(--accent);margin-left:6px}
+.btn{display:inline-block;background:var(--accent);color:white;padding:0.6rem 1rem;border-radius:8px;border:0;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+.btn.small{padding:0.4rem 0.6rem;font-size:0.9rem}
+.hero{padding:2rem 0}
+.profile{display:flex;gap:1.25rem;align-items:center}
+.avatar{width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;background:linear-gradient(135deg,var(--accent),#ff7b95);box-shadow:0 6px 20px rgba(124,92,255,0.2)}
+.intro h2{margin:0 0 0.25rem}
+.lead{color:var(--muted);margin:0 0 0.75rem}
+.cta .btn{margin-right:0.5rem}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1rem;border-radius:12px;margin-top:1rem;border:1px solid rgba(255,255,255,0.03)}
+.info-list{list-style:none;padding:0;margin:0.5rem 0 0}
+.info-list li{color:var(--muted);margin:0.25rem 0}
+.skills-grid{display:flex;flex-wrap:wrap;gap:0.5rem}
+.badge{background:var(--glass);padding:0.45rem 0.7rem;border-radius:999px;color:var(--muted);font-weight:600}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.75rem;margin-top:0.75rem}
+.project{background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);padding:0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.02)}
+.contact-card form{display:grid;gap:0.5rem}
+.contact-card label{display:block;font-size:0.9rem;color:var(--muted)}
+.contact-card input,.contact-card textarea{width:100%;padding:0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+.form-actions{text-align:right}
+.muted{color:var(--muted);font-size:0.95rem}
+.site-footer{padding:1.25rem 0;color:var(--muted);text-align:center}
+@media (max-width:760px){
+  .profile{flex-direction:row;gap:0.9rem}
+  .avatar{width:88px;height:88px}
+}
+/* light theme */
+body.light{--bg:#f6f8fb;--text:#0b1220;--muted:#50606f;--card:#ffffff;--glass:rgba(2,6,23,0.03);background:linear-gradient(180deg,#f8fbff 0%,#eef4ff 60%)}
+body.light .logo span{color:#5d3bff}
+body.light .btn{background:#5d3bff}
+/* small animations */
+.card, .project{transition:transform 220ms ease,box-shadow 220ms ease}
+.project:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(2,6,23,0.35)}
+.avatar{transition:transform 300ms cubic-bezier(.2,.9,.2,1)}
+.avatar:hover{transform:scale(1.04)}
